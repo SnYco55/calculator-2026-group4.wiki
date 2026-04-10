@@ -10,7 +10,12 @@ I did not use AI to design or code the core logic of the application. It solely 
 
 
 ## Moulin Léo
+###I used AI to : 
+*Explore documentations quicker (for antlr4 and BigDecimal)
+*Add more javadoc (which I rewiewed after)
+*To do faster refactoring (for tests methods for example)
 
+I mainly used Gemini.
 
 ## Sauvenière Nicolas
 ### I personally use AI to help me in the following tasks:
