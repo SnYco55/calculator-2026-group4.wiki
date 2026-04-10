@@ -15,7 +15,7 @@ Decimal numbers with arbitrary precision.
 3.14
 -2.5
 0.0001
-1e10
+1E-10
 ```
 
 **Supported operations:**
