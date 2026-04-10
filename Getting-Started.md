@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Build the Project
 
 ```bash
