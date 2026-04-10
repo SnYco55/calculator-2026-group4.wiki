@@ -19,4 +19,5 @@ All the source code I submitted (notably regarding the REPL terminal logic and t
 * Debugging complex bugs that happen only in specific situations, especially when a project grows and multiple features interact, making issues harder to identify
 * Fixing npm dependency conflicts and version incompatibilities between libraries 
 * Generating release notes summaries (with Copilot) to clearly describe changes between versions
+
 I mainly use Claude for these tasks.
