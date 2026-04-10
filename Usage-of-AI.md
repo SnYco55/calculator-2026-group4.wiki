@@ -1,6 +1,6 @@
 ## Abdelouahad Alla
 In accordance with the course guidelines, I declare having used an AI assistant very occasionally during my participation in the project.
-* **Member concerned:** Abdelouahad Alla (the other group members did not explicitly make use of AI).
+* **Member concerned:** Abdelouahad Alla
 * **Usage extent:** Very minor.
 ### Scope of usage:
 I did not use AI to design or code the core logic of the application. It solely served as a supplementary assistant to save time on minor peripheral tasks:
