@@ -1,12 +1,20 @@
 ## Abdelouahad Alla
-In accordance with the course guidelines, I declare having used an AI assistant very occasionally during my participation in the project.
-* **Member concerned:** Abdelouahad Alla
-* **Usage extent:** Very minor.
+## Artificial Intelligence Usage
+
+In accordance with the course guidelines, I declare having used an AI assistant transparently during my participation in the project.
+
+* **Usage extent:** Occasional.
+
 ### Scope of usage:
-I did not use AI to design or code the core logic of the application. It solely served as a supplementary assistant to save time on minor peripheral tasks:
-1. **Assistance with documentation formatting:** I used the AI to review spelling errors and help properly format the 
-[README.md]  and  [CHANGELOG.md]  files to ensure our GitHub repository's presentation was clean and professional.
-2. **Occasional troubleshooting hints:** It provided very brief clues when I was stuck on obscure terminal error messages (for example: resolving Git branch conflicts during merges).
+
+I utilized AI assistance as a helpful tool to speed up repetitive tasks and get ideas, while keeping full control over the actual logic and implementation of my code.
+
+1. **Code Refactoring Hints:** While I implemented the **Visitor Design Pattern** myself, I occasionally used the AI to get syntax examples and ideas on how to properly structure the `Evaluator` and `Printer` classes to avoid duplicating code.
+2. **Generating Tests:** I used the AI to help me quickly generate the repetitive parts of the `JUnit` tests for `MyReal` and `MyComplex`, especially for edge cases (like `NaN` and `Infinity`). This saved time and improved our SonarQube score.
+3. **Documentation & Formatting:** I used the AI to review spelling errors and format the [CHANGELOG.md] cleanly according to *Conventional Commits*, as well as structuring the [README.md]
+
+All the core logic, problem-solving, and final code reviews were strictly done by myself without AI 
+
 
 
 ## Moulin Léo
