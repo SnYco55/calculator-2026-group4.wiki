@@ -15,7 +15,7 @@ All the source code I submitted (notably regarding the REPL terminal logic and t
 
 ## Sauvenière Nicolas
 ### I personally use AI to help me in the following tasks:
-* Writing and improving code documentation 
+* Writing and improving code documentation
 * Debugging complex bugs that happen only in specific situations, especially when a project grows and multiple features interact, making issues harder to identify
 * Fixing npm dependency conflicts and version incompatibilities between libraries 
 * Generating release notes summaries (with Copilot) to clearly describe changes between versions
