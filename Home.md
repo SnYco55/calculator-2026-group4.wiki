@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the Calculator 2026 documentation.
 
 ## Quick Start
