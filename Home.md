@@ -7,8 +7,8 @@ Welcome to the Calculator 2026 documentation.
 | Run the application | [Getting Started](Getting-Started) |
 | Understand the system | [How It Works](How-It-Works) |
 | Use the API | [API Endpoints](API-Endpoints) |
-| Develop features | [Development](Development) |
 | Number formats | [Number Types](Number-Types) |
+| Develop features | [Development](Development) |
 
 ## Pages
 
