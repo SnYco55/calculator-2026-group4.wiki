@@ -9,3 +9,15 @@ I did not use AI to design or code the core logic of the application. It solely 
 files to ensure our GitHub repository's presentation was clean and professional.
 2. **Occasional troubleshooting hints:** It provided very brief clues when I was stuck on obscure terminal error messages (for example: resolving Git branch conflicts during merges).
 All the source code I submitted (notably regarding the REPL terminal logic and the Visitor pattern implementation) is entirely my own personal work.
+
+
+
+
+
+## Sauvenière Nicolas
+### I personally use AI to help me in the following tasks:
+* Writing and improving code documentation 
+* Debugging complex bugs that happen only in specific situations, especially when a project grows and multiple features interact, making issues harder to identify
+* Fixing npm dependency conflicts and version incompatibilities between libraries 
+* Generating release notes summaries (with Copilot) to clearly describe changes between versions
+I mainly use Claude for these tasks.
