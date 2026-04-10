@@ -199,23 +199,6 @@ Output in `frontend/build/`
 
 ---
 
-## Debugging
-
-### Java Debugging
-
-```bash
-mvn -Dmaven.surefire.debug test
-```
-
-Connect debugger to port 5005.
-
-### Frontend Debugging
-
-Use browser DevTools: `F12`
-
-Recommended: React DevTools browser extension
-
----
 
 ## Common Issues
 
