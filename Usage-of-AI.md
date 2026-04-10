@@ -10,7 +10,7 @@ files to ensure our GitHub repository's presentation was clean and professional.
 2. **Occasional troubleshooting hints:** It provided very brief clues when I was stuck on obscure terminal error messages (for example: resolving Git branch conflicts during merges).
 All the source code I submitted (notably regarding the REPL terminal logic and the Visitor pattern implementation) is entirely my own personal work.
 
-
+## Moulin Léo
 
 
 ## Sauvenière Nicolas
