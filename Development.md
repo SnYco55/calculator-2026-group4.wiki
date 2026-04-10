@@ -136,7 +136,7 @@ Add function name to the list:
 
 ### Step 2: Implement logic
 
-Add to the parser or evaluator implementation.
+Add to the Parser class the implementation.
 
 ### Step 3: Test
 
