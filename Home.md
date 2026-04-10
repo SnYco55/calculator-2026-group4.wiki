@@ -9,6 +9,7 @@ Welcome to the Calculator 2026 documentation.
 | Use the API | [API Endpoints](API-Endpoints) |
 | Number formats | [Number Types](Number-Types) |
 | Develop features | [Development](Development) |
+| Usage of AI | [Usage of AI](Usage-of-AI) |
 
 ## Pages
 
@@ -17,5 +18,6 @@ Welcome to the Calculator 2026 documentation.
 3. **[API Endpoints](API-Endpoints)** - REST API reference
 4. **[Number Types](Number-Types)** - Supported number formats
 5. **[Development](Development)** - Guide for developers
+6. **[Usage of AI](Usage-of-AI)** - Usage of AI details
 
 
