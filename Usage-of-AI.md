@@ -1,4 +1,6 @@
-## Artificial Intelligence Usage
+# Artificial Intelligence Usage
+
+## Abdelouahad Alla
 In accordance with the course guidelines, I declare having used an AI assistant very occasionally during my participation in the project.
 * **Member concerned:** Abdelouahad Alla (the other group members did not explicitly make use of AI).
 * **Usage extent:** Very minor.
